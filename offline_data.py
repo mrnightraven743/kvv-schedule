@@ -1,9 +1,9 @@
-# Auto-generated via GitHub Actions: 2026-12-17 07:58:55.727668
+# Auto-generated via GitHub Actions: 2026-12-18 07:40:02.064510
 SCHEDULE = {
     0: [],
     1: [],
     2: [],
-    3: [(44, 'S1', 'Homburg (Saar) Hbf')],
+    3: [],
     4: [],
     5: [],
     6: [],
