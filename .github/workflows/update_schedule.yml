@@ -31,5 +31,4 @@ jobs:
           git config --global user.name 'KVV Bot'
           git config --global user.email 'bot@noreply.github.com'
           git add offline_data.py
-          git commit -m "Auto-update schedule" || exit 0
-          git push
+          git diff --cached --quiet || (git commit -m "Auto-update schedule" && git push)
