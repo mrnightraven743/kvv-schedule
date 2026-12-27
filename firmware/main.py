@@ -76,8 +76,8 @@ REPLACEMENTS = {
     "Hauptbahnhof": "Hbf",
     ", ": " ",
     
-    "Вікторія": "Sonechko",
-    "Наталя": "Mutter"
+    "user1": "users_name",
+    "user2": "users_2_name"
 }
 
 # Bitmap for WiFi icon
