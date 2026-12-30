@@ -1,4 +1,4 @@
-# Auto-generated via GitHub Actions: 2026-12-29 10:00:00 CET
+# Auto-generated via GitHub Actions: 2026-12-30 09:54:30 CET
 SCHEDULE = {
     0: [],
     1: [(3, 'S3', 'Karlsruhe Hbf')],
